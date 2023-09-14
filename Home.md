@@ -6,7 +6,7 @@ Flying the Zibo 737 in Xplane you can uplink the forecast into the FMC. This for
 * listens to a custom directory (probably your flightplan dir) and is triggered by newly created xml files. For each file created the file is copied (renamed in the future) to the filename matching the flightplan you use
 
 ## Installation
-[https://github.com/chezhj/sbRenamer/wiki/Installation](Installation page)
+[Installation page](https://github.com/chezhj/sbRenamer/wiki/Installation)
 
 
 ## Manual
