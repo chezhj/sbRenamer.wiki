@@ -8,6 +8,7 @@ Windows only!!
 * Select directory where you want to install sbRenamer
 ![Shortcuts](https://github.com/chezhj/sbRenamer/blob/master/images/install-shortcuts.png) 
 * Select shortcuts you want to be created. If you want sbRenamer to start automatically, make sure you check the "startup folder" shortcut
+
 ![Ready](https://github.com/chezhj/sbRenamer/blob/master/images/install-ready.png)
 * Check if everything is okay and select install
 ![Run](https://github.com/chezhj/sbRenamer/blob/master/images/install-launch.png)
