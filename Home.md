@@ -10,5 +10,6 @@ Flying the Zibo 737 in Xplane you can uplink the forecast into the FMC. This for
 
 
 ## Manual
+[Manual page](https://github.com/chezhj/sbRenamer/wiki/Manual)
 ## Future features
 ## FAQ's
