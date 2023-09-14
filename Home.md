@@ -8,8 +8,8 @@ Flying the Zibo 737 in Xplane you can uplink the forecast into the FMC. This for
 ## Installation
 Windows only!!
 Download installer from [releases](https://github.com/chezhj/sbRenamer/releases)
-Run downloaded file
-You will get a warning as the installation is not signed.
+* Run downloaded file
+* You will get a warning as the installation is not signed.
 ![Warning in Dutch](https://github.com/chezhj/sbRenamer/blob/master/images/install-protected.png)
 
 ## Manual
