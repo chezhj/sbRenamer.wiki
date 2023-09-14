@@ -1,4 +1,5 @@
 Windows only!!
+* Upgrade, just run installer after closing sbRenamer
 * Download installer from [releases](https://github.com/chezhj/sbRenamer/releases)
 * Run downloaded file
 * You will get a warning as the installation is not signed.
