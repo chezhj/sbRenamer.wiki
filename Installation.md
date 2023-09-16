@@ -1,4 +1,6 @@
 Windows only!!
+There a two options use the installer or manual install
+### Installer
 * Upgrade, just run installer after closing sbRenamer
 * Download installer from [releases](https://github.com/chezhj/sbRenamer/releases)
 You might get a waring while trying to download, as the installation file is not signed.
@@ -17,3 +19,11 @@ You might get a waring while trying to download, as the installation file is not
 * After a few seconds the installation will be completed and you are ready to run sbRenamer.
 
 Check manual for configuration
+
+### Manual installation
+* Download sbRenamer.zip
+* if you are upgrading, make sure save your config.ini 
+* Unzip to a directory of your preference
+* If you want sbRenamer to start when windows starts, create a shortcut in your startup directory
+
+That's all. check the manual for configuration 
