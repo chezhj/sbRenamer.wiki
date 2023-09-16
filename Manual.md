@@ -5,6 +5,7 @@
 + Filename format: choose ICAOICAO.xml if you use flight plans from Navigraph or ICAOICAO01.xml if you use Simbrief flight plans
 + Auto start: Select if you want sbRenamer to start automatically
 + Auto hide: Select if you want sbRenamer to hide in the system tray
++ Save original XML: (default True): sbRenamer will copy the xml file to the format to be very safe, uncheck to rename.
 + Log to file: select if you want a logfile. Probably needed if you find an issue
 + Log level: if logging to file is active, you can set the level
 
