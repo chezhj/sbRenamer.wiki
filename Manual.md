@@ -12,7 +12,7 @@
 **After changing one of these options, make sure you select SAVE**
 
 ### Manual configuration 
-If needed you van edit the config.ini in the directory where you installen sbRenamer
+If needed you can edit the config.ini in the directory where you installen sbRenamer
 
 ### Running
 * Now "Start" the sbRenamer
