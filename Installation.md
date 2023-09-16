@@ -21,6 +21,7 @@ You might get a waring while trying to download, as the installation file is not
 Check manual for configuration
 
 ### Manual installation
+
 * Download sbRenamer.zip
 * if you are upgrading, make sure save your config.ini 
 * Unzip to a directory of your preference
