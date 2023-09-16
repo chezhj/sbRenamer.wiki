@@ -23,7 +23,7 @@ Check manual for configuration
 ### Manual installation
 
 * Download sbRenamer.zip
-* if you are upgrading, make sure save your config.ini 
+* if you are upgrading, make sure save your config.ini, new installation create an empty config.ini or download from release folder. Place in sbRenamer directory. Pay attention, sbRenamer will not start without config.ini 
 * Unzip to a directory of your preference
 * If you want sbRenamer to start when windows starts, create a shortcut in your startup directory
 
